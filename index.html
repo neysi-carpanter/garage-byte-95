@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GARAGE BYTE '95</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="gate" hidden>
+  <h1>GARAGE BYTE '95</h1>
+  <p>Выберите язык · Оберіть мову · Choose your language</p>
+  <div class="langs">
+    <button data-act="lang" data-v="ru">Русский</button>
+    <button data-act="lang" data-v="ua">Українська</button>
+    <button data-act="lang" data-v="en">English</button>
+  </div>
+</div>
+<div id="fx"></div>
+<div id="toasts"></div>
+
+<header id="top">
+  <div class="logo">GARAGE BYTE '95<small data-i18n="tagline"></small></div>
+  <div class="stats">
+    <div class="stat"><span data-i18n="st.date"></span><b id="stDate"></b></div>
+    <div class="stat"><span data-i18n="st.balance"></span><b id="stBal"></b></div>
+    <div class="stat"><span data-i18n="st.energy"></span><b id="stEn"></b></div>
+    <div class="stat"><span data-i18n="st.rep"></span><b id="stRep"></b></div>
+    <div class="stat"><span data-i18n="st.hype"></span><b id="stHype"></b></div>
+    <div class="stat"><span data-i18n="st.loc"></span><b id="stLoc"></b></div>
+  </div>
+  <div class="ctrl">
+    <div class="seg" id="speedSeg">
+      <button data-act="speed" data-v="0">❚❚</button>
+      <button data-act="speed" data-v="1">1x</button>
+      <button data-act="speed" data-v="2">2x</button>
+      <button data-act="speed" data-v="5">5x</button>
+    </div>
+    <button data-act="skip" class="mono">+7d</button>
+    <button data-act="notify" id="notifyBtn">🔔</button>
+    <button data-act="music" id="musicBtn">🎵</button>
+    <button data-act="sound" id="soundBtn">🔊</button>
+    <button data-act="cloud" id="cloudBtn" title="Cloud / Save code">☁</button>
+    <button data-act="newgame" id="newBtn">↺</button>
+    <div class="seg" id="langSeg">
+      <button data-act="lang" data-v="ru">RU</button>
+      <button data-act="lang" data-v="ua">UA</button>
+      <button data-act="lang" data-v="en">EN</button>
+    </div>
+  </div>
+</header>
+<nav id="nav"></nav>
+<aside id="hint" hidden></aside>
+<aside id="evt" hidden></aside>
+<div id="sceneWrap" hidden><canvas id="scene" width="960" height="280"></canvas></div>
+<main id="view"></main>
+
+<script src="js/i18n.js"></script>
+<script src="js/config.js"></script>
+<script src="js/state.js"></script>
+<script src="js/economy.js"></script>
+<script src="js/save.js"></script>
+<script src="js/cloud.js"></script>
+<script src="js/fx-audio.js"></script>
+<script src="js/icons.js"></script>
+<script src="js/scene.js"></script>
+<script src="js/shift.js"></script>
+<script src="js/viewer.js"></script>
+<script src="js/views.js"></script>
+<script src="js/render.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
